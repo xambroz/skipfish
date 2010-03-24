@@ -1,0 +1,1 @@
+[1;33m[!] WARNING: [1;37mWordlist 'FOO' contained no valid entries.[0m
